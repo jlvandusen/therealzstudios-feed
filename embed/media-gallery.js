@@ -2,7 +2,9 @@
    Usage (one HTML/embed block on the page):
      <div class="trzs-media" data-game="clash"></div>
      <script src="https://feed.therealzstudios.com/embed/media-gallery.js" defer></script>
-   data-game     = the feed folder: "clash" (Clash of Crests) or "defy" (DEFY).
+   data-game     = the feed folder: "clash" (Clash of Crests) or "defy" (DEFY), or "games-<slug>" for the studio's
+                   per-game galleries in studio/media/games/<slug>/ (games-defy, games-clash, games-nightmarch,
+                   games-sacred-successor; sections "trailers" and "screens").
    Optional:
      data-section  = section ids to show, comma separated, in that order (default: all), e.g. "trailers,screenshots".
                      Clash sections: trailers, teasers, screenshots, expansions, sable_cross, camelot, highseas, wildmarches.
@@ -157,7 +159,9 @@
     host.textContent = "";
     var msg = el("p", "trzs-mmsg", "Loading media...");
     host.appendChild(msg);
-    fetch(FEED + game + "/media.json", { cache: "no-cache" })
+    // "games-<slug>" reads the studio's per-game gallery (studio/media/games/<slug>/media.json).
+    var path = game.indexOf("games-") === 0 ? "studio/media/games/" + game.slice(6) : game;
+    fetch(FEED + path + "/media.json", { cache: "no-cache" })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (doc) {
         var secs = doc.sections || [];

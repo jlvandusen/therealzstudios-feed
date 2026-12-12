@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-12T22:01:36Z",
+  "game": "sacred-successor",
+  "title": "Sacred Successor: The Sundered Crowns",
+  "steamAppId": "5677440",
+  "storeUrl": "https://store.steampowered.com/app/5677440/",
+  "sections": [
+    {
+      "id": "trailers",
+      "title": "Trailer",
+      "status": "available",
+      "items": [
+        {
+          "type": "video",
+          "src": "https://feed.therealzstudios.com/studio/media/games/sacred-successor/gameplay_trailer.mp4",
+          "poster": "https://feed.therealzstudios.com/studio/media/games/sacred-successor/gameplay_trailer_poster.jpg",
+          "width": 1280,
+          "height": 720,
+          "duration": 71.2,
+          "caption": "Gameplay trailer"
+        }
+      ]
+    },
+    {
+      "id": "screens",
+      "title": "In pictures",
+      "status": "available",
+      "items": [
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/sacred-successor/header_capsule.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/sacred-successor/header_capsule_thumb.webp",
+          "width": 920,
+          "height": 430,
+          "caption": "Sacred Successor: The Sundered Crowns, coming soon on Steam"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/sacred-successor/duel_gargoyle.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/sacred-successor/duel_gargoyle_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "Battle close-up: Aurien against a gargoyle on Saltmere's quay"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/sacred-successor/widows_span.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/sacred-successor/widows_span_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "The Widow's Span: the rope bridge over the gorge"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/sacred-successor/attack_forecast.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/sacred-successor/attack_forecast_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "The attack forecast: high ground +10 hit, +1 damage; uphill -10 hit"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/sacred-successor/brother_and_sister.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/sacred-successor/brother_and_sister_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "Aurien and Maren's support talk on the snowy pass"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/sacred-successor/thornwall_snow.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/sacred-successor/thornwall_snow_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "Thornwall, the stone town under snow"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/sacred-successor/story_harrowgate.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/sacred-successor/story_harrowgate_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "The opening's painted plate: Harrowgate at dusk"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/sacred-successor/vigil_crest.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/sacred-successor/vigil_crest_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "Vigil Crest at night: a village to walk"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/sacred-successor/unit_sheet.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/sacred-successor/unit_sheet_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "Aurien's sheet: stats, growths, talents"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/sacred-successor/barrow_dungeon.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/sacred-successor/barrow_dungeon_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "A barrow floor under lanterns: levers, a chest, the stair down"
+        }
+      ]
+    }
+  ]
+}

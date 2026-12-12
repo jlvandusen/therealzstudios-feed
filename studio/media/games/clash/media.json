@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-12T21:54:10Z",
+  "game": "clash",
+  "title": "Clash of Crests",
+  "steamAppId": "4600990",
+  "storeUrl": "https://store.steampowered.com/app/4600990/",
+  "sections": [
+    {
+      "id": "trailers",
+      "title": "Trailer",
+      "status": "available",
+      "items": [
+        {
+          "type": "video",
+          "src": "https://feed.therealzstudios.com/clash/media/clash_of_crests_videos_coc_trailer_v1_1920x1080.mp4",
+          "poster": "https://feed.therealzstudios.com/clash/media/clash_of_crests_videos_coc_trailer_v1_1920x1080_poster.jpg",
+          "caption": "Clash of Crests - gameplay trailer"
+        }
+      ]
+    },
+    {
+      "id": "screens",
+      "title": "New expansions in pictures",
+      "status": "available",
+      "items": [
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/clash/purple_and_fire_01.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/clash/purple_and_fire_01_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "The Purple and the Fire: Greek fire"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/clash/purple_and_fire_02.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/clash/purple_and_fire_02_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "The Purple and the Fire: Varangians clash in the palace"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/clash/purple_and_fire_03.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/clash/purple_and_fire_03_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "The Purple and the Fire: fire on the water"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/clash/sisters_of_the_glade_01.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/clash/sisters_of_the_glade_01_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "Sisters of the Glade: the dark riders"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/clash/sisters_of_the_glade_02.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/clash/sisters_of_the_glade_02_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "Sisters of the Glade: the Thornwood run"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/clash/wild_marches_01.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/clash/wild_marches_01_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "The Wild Marches: a clash at the mill"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/clash/wild_marches_02.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/clash/wild_marches_02_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "The Wild Marches: struck at range"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/clash/wild_marches_03.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/clash/wild_marches_03_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "The Wild Marches: first clash"
+        }
+      ]
+    }
+  ]
+}

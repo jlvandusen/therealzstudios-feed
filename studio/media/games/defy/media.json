@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-12T21:57:22Z",
+  "game": "defy",
+  "title": "DEFY",
+  "steamAppId": "5339620",
+  "storeUrl": "https://store.steampowered.com/app/5339620/",
+  "sections": [
+    {
+      "id": "trailers",
+      "title": "Trailer",
+      "status": "available",
+      "items": [
+        {
+          "type": "video",
+          "src": "https://feed.therealzstudios.com/studio/media/games/defy/galecrest_trailer.mp4",
+          "poster": "https://feed.therealzstudios.com/studio/media/games/defy/galecrest_trailer_poster.jpg",
+          "width": 1280,
+          "height": 720,
+          "duration": 85.2,
+          "caption": "Galecrest Sovereignty gameplay trailer"
+        }
+      ]
+    },
+    {
+      "id": "screens",
+      "title": "Latest updates in pictures",
+      "status": "available",
+      "items": [
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/defy/galecrest_01.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/defy/galecrest_01_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "Galecrest Sovereignty, nation DLC (released Dec 2, 2026)"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/defy/galecrest_02.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/defy/galecrest_02_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "Galecrest Sovereignty, nation DLC (released Dec 2, 2026)"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/defy/galecrest_03.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/defy/galecrest_03_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "Galecrest Sovereignty, nation DLC (released Dec 2, 2026)"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/defy/wild_weather_01.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/defy/wild_weather_01_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "Wild Weather, add-on DLC (released Dec 2, 2026)"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/defy/emberwake_convoy_01.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/defy/emberwake_convoy_01_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "Emberwake Convoy, add-on DLC (released Nov 30, 2026)"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/defy/urban_warfare_01.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/defy/urban_warfare_01_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "Urban Warfare, add-on DLC (released Nov 30, 2026)"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/defy/harrow_01.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/defy/harrow_01_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "The Harrow, faction DLC (released Nov 26, 2026)"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/defy/delugen_reach_01.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/defy/delugen_reach_01_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "Delugen Reach, nation DLC (released Nov 26, 2026)"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/defy/base_village_assault.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/defy/base_village_assault_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "DEFY: a village assault on Three Fords"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/defy/base_forest_ablaze.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/defy/base_forest_ablaze_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "DEFY: a tank line by a burning forest on Three Fords"
+        }
+      ]
+    }
+  ]
+}
