@@ -63,6 +63,7 @@
     play.onclick = function () {
       var f = el("iframe"); f.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1";
       f.title = it.title || "Video"; f.allow = "autoplay; encrypted-media; picture-in-picture"; f.allowFullscreen = true;
+      f.referrerPolicy = "strict-origin-when-cross-origin"; // YouTube error 153 without a referrer
       box.textContent = ""; box.style.display = "block"; box.appendChild(f);
     };
     box.appendChild(play); c.appendChild(box);

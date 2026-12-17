@@ -88,6 +88,8 @@
     } else if (it.type === "youtube") {
       var f = el("iframe");
       f.src = "https://www.youtube-nocookie.com/embed/" + ytId(it.youtube) + "?autoplay=1&rel=0";
+      // YouTube refuses to play (error 153) without a referrer; the website sends none by default (same-origin).
+      f.referrerPolicy = "strict-origin-when-cross-origin";
       f.allow = "autoplay; encrypted-media; fullscreen"; f.allowFullscreen = true; f.title = it.caption || "Video";
       stage.appendChild(f);
     } else {
