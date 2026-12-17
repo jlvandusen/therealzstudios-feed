@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-17T12:00:00Z",
+  "note": "Reviews and coverage shown on the website by embed/press.js. Paid coverage must keep disclosure set. Premiere times are UTC.",
+  "items": [
+    {
+      "id": "sd-clash-review",
+      "game": "clash",
+      "kind": "review",
+      "outlet": "The Strategy Dispatch",
+      "author": "Richard Yorke",
+      "title": "Clash of Crests Review",
+      "url": "https://thestrategydispatch.co.uk/clash-of-crests-review.html",
+      "quote": "Come for the medieval hex battles, stay for the satisfaction of watching a line you built hold.",
+      "disclosure": "Paid review"
+    },
+    {
+      "id": "sd-clash-video",
+      "game": "clash",
+      "kind": "video",
+      "outlet": "The Strategy Dispatch",
+      "author": "Richard Yorke",
+      "title": "Clash of Crests on video",
+      "youtube": "z15hpyY99FM",
+      "premiere": "2026-12-17T18:00:00Z",
+      "disclosure": "Paid review"
+    },
+    {
+      "id": "sd-defy-review",
+      "game": "defy",
+      "kind": "review",
+      "outlet": "The Strategy Dispatch",
+      "author": "Richard Yorke",
+      "title": "DEFY Review",
+      "url": "https://thestrategydispatch.co.uk/defy-review.html",
+      "quote": "DEFY looks good in motion, and the larger units give its battles a real sense of scale.",
+      "disclosure": "Paid review"
+    },
+    {
+      "id": "sd-defy-video",
+      "game": "defy",
+      "kind": "video",
+      "outlet": "The Strategy Dispatch",
+      "author": "Richard Yorke",
+      "title": "DEFY on video",
+      "youtube": "jAH40UOMtIY",
+      "premiere": "2026-12-23T12:00:00Z",
+      "disclosure": "Paid review"
+    }
+  ]
+}
