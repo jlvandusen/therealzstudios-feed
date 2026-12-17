@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-12T21:59:21Z",
+  "updated": "2026-12-17T16:00:00Z",
   "game": "nightmarch",
   "title": "Nightmarch: The Wandering Tower",
   "steamAppId": "5614420",
@@ -8,9 +8,15 @@
   "sections": [
     {
       "id": "trailers",
-      "title": "Trailer",
+      "title": "Trailers",
       "status": "available",
       "items": [
+        {
+          "type": "video",
+          "src": "https://feed.therealzstudios.com/studio/media/games/nightmarch/hybrid_trailer.mp4",
+          "poster": "https://feed.therealzstudios.com/studio/media/games/nightmarch/hybrid_trailer_poster.jpg",
+          "caption": "Digital, physical, or both: the Nightmarch trailer (board shots are renders of the printed pieces)"
+        },
         {
           "type": "youtube",
           "youtube": "Qg7eFjszwIw",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-12T22:01:36Z",
+  "updated": "2026-12-17T16:00:00Z",
   "game": "sacred-successor",
   "title": "Sacred Successor: The Sundered Crowns",
   "steamAppId": "5677440",
@@ -8,7 +8,7 @@
   "sections": [
     {
       "id": "trailers",
-      "title": "Trailer",
+      "title": "Trailers",
       "status": "available",
       "items": [
         {
@@ -19,6 +19,12 @@
           "height": 720,
           "duration": 71.2,
           "caption": "Gameplay trailer"
+        },
+        {
+          "type": "video",
+          "src": "https://feed.therealzstudios.com/studio/media/games/sacred-successor/doors_short.mp4",
+          "poster": "https://feed.therealzstudios.com/studio/media/games/sacred-successor/doors_short_poster.jpg",
+          "caption": "Walk into the tavern: Millbrook and the Drowned Bell"
         }
       ]
     },
