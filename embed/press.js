@@ -76,9 +76,13 @@
     host.style.setProperty("--pt", t.text); host.style.setProperty("--pd", t.dim); host.style.setProperty("--pbt", t.btn);
     host.style.setProperty("--pbx", t.btnText); host.style.setProperty("--pf", t.font);
     host.textContent = "";
+    // The page may load this script more than once: only the newest render may fill the host.
+    var token = String(Math.random()); host.setAttribute("data-trzs-render", token);
     fetch(FEED + "studio/press.json", { cache: "no-cache" })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (doc) {
+        if (host.getAttribute("data-trzs-render") !== token) return;
+        host.textContent = "";
         (doc.items || []).filter(function (it) { return !game || it.game === game; }).forEach(function (it) {
           var c = card(it, t); if (c) host.appendChild(c);
         });
