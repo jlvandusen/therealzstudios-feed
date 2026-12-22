@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-22T15:00:00Z",
+  "game": "skylancers",
+  "title": "SkyLancers",
+  "steamAppId": "5677350",
+  "storeUrl": "https://store.steampowered.com/app/5677350/",
+  "sections": [
+    {
+      "id": "trailers",
+      "title": "Trailers",
+      "status": "available",
+      "items": [
+        {
+          "type": "video",
+          "src": "https://feed.therealzstudios.com/studio/media/games/skylancers/broadsides_trailer.mp4",
+          "poster": "https://feed.therealzstudios.com/studio/media/games/skylancers/broadsides_trailer_poster.jpg",
+          "caption": "SkyLancers gameplay: Broadsides (in-engine)"
+        }
+      ]
+    },
+    {
+      "id": "screens",
+      "title": "In pictures",
+      "status": "available",
+      "items": [
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/skylancers/broadside_fireball.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/skylancers/broadside_fireball_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "A broadside lands: fireballs on the hit"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/skylancers/fortress_flank.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/skylancers/fortress_flank_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "Running past a fortress at sunset"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/skylancers/two_ships.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/skylancers/two_ships_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "Two warships close in among the clouds"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/skylancers/sunset_line.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/skylancers/sunset_line_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "A lone warship over the drowned sea"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/skylancers/evening_patrol.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/skylancers/evening_patrol_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "Evening patrol over the last floating islands"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/skylancers/gas_lift.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/skylancers/gas_lift_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "Held aloft by lift gas"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/skylancers/cloud_run.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/skylancers/cloud_run_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "Out of the cloud bank, guns run out"
+        },
+        {
+          "type": "image",
+          "src": "https://feed.therealzstudios.com/studio/media/games/skylancers/above_the_clouds.webp",
+          "thumb": "https://feed.therealzstudios.com/studio/media/games/skylancers/above_the_clouds_thumb.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "Above the clouds, a fleet on the horizon"
+        }
+      ]
+    }
+  ]
+}
